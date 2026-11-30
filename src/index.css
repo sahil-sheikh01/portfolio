@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Namdhinggo:wght@400;500;600;700;800&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --primary-color: #f7f7f2;
+  --secondary-color: #171717;
+}
+
+.dark {
+  --primary-color: #171717;
+  --secondary-color: #f7f7f2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  height: auto;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  transition: background-color 0.3s ease-out, color 0.3s ease-out;
+}
+
+@theme {
+  --font-heading: "Namdhinggo";
+  --font-body: "Outfit";
+
+  --color-muted-gray: #77776E;
+  --color-accent-green: #667c65;
+
+  --animate-slide-right: slideRight 0.7s ease-out;
+  --animate-slide-left: slideLeft 0.7s ease-out;
+  --animate-slide-down: slideDown 0.7s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-10%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(10%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@layer components {
+  .heading {
+    @apply font-body text-3xl md:text-4xl lg:text-5xl font-semibold text-center;
+  }
+
+  .card {
+    @apply flex flex-col justify-center items-center text-center bg-transparent border border-(--secondary-color)/30 w-full md:w-80 h-40 rounded-2xl;
+  }
+
+  .round-button {
+    @apply bg-accent-green text-white font-medium px-4 py-2 border border-(--secondary-color)/30 rounded-3xl cursor-pointer hover:bg-transparent hover:text-(--secondary-color) transition duration-300 ease-in active:scale-90;
+  }
+
+  .flat-button {
+    @apply bg-transparent flex gap-2 items-center text-sm px-3 py-1 border border-(--secondary-color)/30 cursor-pointer hover:bg-(--secondary-color) hover:text-(--primary-color) transition duration-300 ease-in active:scale-90;
+  }
+
+  .input {
+    @apply w-full bg-transparent border border-(--secondary-color)/30 rounded-sm p-3 outline-0;
+  }
+
+  .hover-effect{
+    @apply hover:scale-110 hover:-translate-y-1 transition-all duration-300 ease-out;
+  }
+}
