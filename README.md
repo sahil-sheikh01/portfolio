@@ -1,16 +1,35 @@
-# React + Vite
+# Portfolio ✨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1366" height="641" alt="portfolio-light-mode" src="https://github.com/user-attachments/assets/83047f9f-c43d-4a82-b55b-5ec7a6e7ae51" />
 
-Currently, two official plugins are available:
+A minimalistic and responsive portfolio website showcasing my projects, tech stach, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ **Tech Stack**
+- React
+- Tailwind CSS
+- JavaScript
 
-## React Compiler
+✨ **Features**
+- Minimalistic & Modern Design
+- Responsive User Interface
+- Project Showcase
+- Tech Stack Showcase
+- Dark Mode Toggle
+- Contact Form Integration
+- Mobile Navigation Menu
+- Smooth UI Transitions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🎯 **What I Learned**
+Through this project, I explored:
 
-## Expanding the ESLint configuration
+- Building responsive interfaces with React
+- Styling components using Tailwind CSS
+- Creating reusable UI components
+- Implementing dark mode functionality
+- Building responsive navigation for mobile devices
+- Adding CSS animations and transitions
+- Integrating EmailJS for contact form submissions
+- Structuring a personal portfolio for showcasing projects and skills
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 **Disclaimer**
+This project was created only for educational purposes. Any third-party assets used in this project belong to their respective owners.
