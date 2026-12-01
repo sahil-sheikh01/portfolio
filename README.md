@@ -2,7 +2,7 @@
 
 <img width="2150" height="1108" alt="portfolio" src="https://github.com/user-attachments/assets/c4729c22-47f3-451a-8606-5371fe321e9d" />
 
-A minimalistic and responsive portfolio website showcasing my projects, tech stack, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
+A minimalist and responsive portfolio website showcasing my projects, tech stack, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
 
 ## 🛠️ Tech Stack
 - React
