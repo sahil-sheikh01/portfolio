@@ -4,12 +4,12 @@
 
 A minimalistic and responsive portfolio website showcasing my projects, tech stach, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
 
-🛠️ **Tech Stack**
+## 🛠️ Tech Stack
 - React
 - Tailwind CSS
 - JavaScript
 
-✨ **Features**
+## ✨ Features
 - Minimalistic & Modern Design
 - Responsive User Interface
 - Project Showcase
@@ -19,7 +19,7 @@ A minimalistic and responsive portfolio website showcasing my projects, tech sta
 - Mobile Navigation Menu
 - Smooth UI Transitions
 
-🎯 **What I Learned**
+## 🎯 What I Learned  
 Through this project, I explored:
 
 - Building responsive interfaces with React
@@ -31,5 +31,5 @@ Through this project, I explored:
 - Integrating EmailJS for contact form submissions
 - Structuring a personal portfolio for showcasing projects and skills
 
-📌 **Disclaimer**
+## 📌 Disclaimer
 This project was created only for educational purposes. Any third-party assets used in this project belong to their respective owners.
