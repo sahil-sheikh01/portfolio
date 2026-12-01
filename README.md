@@ -2,7 +2,7 @@
 
 <img width="1366" height="641" alt="portfolio-light-mode" src="https://github.com/user-attachments/assets/83047f9f-c43d-4a82-b55b-5ec7a6e7ae51" />
 
-A minimalistic and responsive portfolio website showcasing my projects, tech stach, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
+A minimalistic and responsive portfolio website showcasing my projects, tech stack, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
 
 ## 🛠️ Tech Stack
 - React
@@ -16,7 +16,7 @@ A minimalistic and responsive portfolio website showcasing my projects, tech sta
 - Tech Stack Showcase
 - Dark Mode Toggle
 - Contact Form Integration
-- Mobile Navigation Menu
+- Sidebar Navigation Menu
 - Smooth UI Transitions
 
 ## 🎯 What I Learned  
