@@ -1,6 +1,6 @@
 # Portfolio ✨
 
-<img width="2024" height="1108" alt="portfolio" src="https://github.com/user-attachments/assets/ee608c9e-36b3-4a56-bb74-b442972bbb80" />
+<img width="2150" height="1108" alt="portfolio" src="https://github.com/user-attachments/assets/c4729c22-47f3-451a-8606-5371fe321e9d" />
 
 A minimalistic and responsive portfolio website showcasing my projects, tech stack, and experience as a web developer featuring a clean layout, subtle animations, and a focus on simplicity.
 
